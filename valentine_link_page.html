@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffb6c1;
+    font-family:Arial, sans-serif;
+    text-align:center;
+}
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+h1{
+    margin-bottom:30px;
+}
+button{
+    padding:12px 25px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+#no{
+    background:#ccc;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Will you be my Valentine? ❤️</h1>
+<button id="yes" onclick="yesClicked()">Yes</button>
+<button id="no" onmouseover="moveButton()">No</button>
+<p id="result"></p>
+</div>
+
+<script>
+function yesClicked(){
+    document.getElementById("result").innerHTML="Yay! ❤️ I knew it!";
+}
+
+function moveButton(){
+    const btn = document.getElementById("no");
+    const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+    const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+    btn.style.position = "absolute";
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
